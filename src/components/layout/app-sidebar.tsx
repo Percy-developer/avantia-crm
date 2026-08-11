@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import {
@@ -106,9 +107,14 @@ export function AppSidebar({ user }: AppSidebarProps) {
             collapsed ? "justify-center" : "gap-3"
           )}
         >
-          <div className="w-7 h-7 rounded-lg bg-olive-500 flex items-center justify-center shrink-0">
-            <span className="text-white font-bold text-sm">A</span>
-          </div>
+          <Image
+            src="/logo.svg"
+            alt="Avantia CRM"
+            width={28}
+            height={28}
+            className="shrink-0"
+            priority
+          />
           {!collapsed && (
             <motion.span
               initial={{ opacity: 0 }}

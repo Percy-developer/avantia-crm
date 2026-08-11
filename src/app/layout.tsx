@@ -25,7 +25,11 @@ export const metadata: Metadata = {
   description:
     "CRM de representación comercial B2B. Gestiona tu pipeline desde LinkedIn hasta cliente representado.",
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico" },
+    ],
+    apple: "/apple-touch-icon.png",
   },
 };
 

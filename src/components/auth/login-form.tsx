@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { signIn } from "next-auth/react";
@@ -58,6 +59,22 @@ export function LoginForm() {
       transition={{ duration: 0.4, ease: "easeOut" }}
       className="bg-card border border-border rounded-2xl p-8 shadow-xl"
     >
+      {/* Logo */}
+      <div className="flex flex-col items-center mb-8">
+        <Image
+          src="/logo.svg"
+          alt="Avantia CRM"
+          width={64}
+          height={64}
+          className="mb-3"
+          priority
+        />
+        <h1 className="text-2xl font-bold text-foreground">Avantia CRM</h1>
+        <p className="text-sm text-muted-foreground mt-1">
+          Gestión comercial B2B
+        </p>
+      </div>
+
       <div className="mb-6">
         <h2 className="text-xl font-semibold text-foreground">Iniciar sesión</h2>
         <p className="text-sm text-muted-foreground mt-1">
