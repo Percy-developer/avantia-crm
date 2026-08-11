@@ -1,10 +1,10 @@
 import { PrismaClient, CompanyStatus, CompanyType, IcpStatus, Role } from "@prisma/client";
-import { hash } from "crypto";
+import { createHash } from "crypto";
 
 const prisma = new PrismaClient();
 
 function hashPassword(password: string): string {
-  return hash("sha256", password);
+  return createHash("sha256").update(password).digest("hex");
 }
 
 async function main() {
