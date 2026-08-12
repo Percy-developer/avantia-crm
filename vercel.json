@@ -1,16 +1,4 @@
 {
   "buildCommand": "prisma generate && next build",
-  "installCommand": "npm install",
-  "framework": "nextjs",
-  "regions": ["iad1"],
-  "env": {
-    "DATABASE_URL": "@database-url",
-    "AUTH_SECRET": "@auth-secret",
-    "AUTH_URL": "@auth-url",
-    "RESEND_API_KEY": "@resend-api-key",
-    "RESEND_FROM_EMAIL": "@resend-from-email",
-    "UPLOADTHING_SECRET": "@uploadthing-secret",
-    "UPLOADTHING_APP_ID": "@uploadthing-app-id",
-    "NEXT_PUBLIC_APP_URL": "@next-public-app-url"
-  }
+  "framework": "nextjs"
 }

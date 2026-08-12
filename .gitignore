@@ -68,3 +68,4 @@ temp/
 *.backup
 *.bak
 *.old
+.env*
